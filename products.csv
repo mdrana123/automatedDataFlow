@@ -1,0 +1,11 @@
+product_id,product_name,category,price,stock
+1,Laptop,Electronics,12000,10
+2,Smartphone,Electronics,8000,25
+3,Headphones,Accessories,1200,50
+4,Desk Chair,Furniture,1500,15
+5,Coffee Machine,Home Appliance,2200,8
+6,Backpack,Accessories,900,40
+7,Monitor,Electronics,3000,12
+8,Keyboard,Accessories,400,60
+9,Running Shoes,Sports,1200,20
+10,Water Bottle,Sports,200,100
